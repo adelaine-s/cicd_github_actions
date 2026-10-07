@@ -1,0 +1,13 @@
+name: Hello Github Actions
+on:
+  push:
+jobs:
+  hello:
+    runs-on: ubuntu-latest
+    steps:
+      - name: say hello
+        run: echo "hello from GA"
+      - name: show date
+        run: date
+      - name: show os
+        run: uname -a
