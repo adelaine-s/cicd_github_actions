@@ -20,9 +20,6 @@ jobs:
       - name: install dependecies
         run: pip install -r flask-ci/requirements.txt
 
-      - name: install pytest
-        run: pip install pytest
-
       - name: run tests
         working-directory: ./flask-ci
         run: pytest
