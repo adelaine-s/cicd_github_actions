@@ -27,7 +27,7 @@ jobs:
           password: ${{ secrets.DOCKER_PASSWORD }}
 
       - name: build docker image
-        run: docker build -t ${{ secrets.DOCKER_USERNAME }}/my-flask-app:latest
+        run: docker build -t ${{ secrets.DOCKER_USERNAME }}/my-flask-app:latest ./container_py
 
       - name: push image to docker registry
         run: docker push ${{ secrets.DOCKER_USERNAME }}/my-flask-app:latest

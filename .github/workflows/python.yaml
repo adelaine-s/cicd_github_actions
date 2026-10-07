@@ -1,4 +1,4 @@
-name: python pipeline
+name: python pipeline - app.py at root
 on:
   push:
   pull_request:
