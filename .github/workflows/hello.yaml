@@ -7,7 +7,18 @@ jobs:
     steps:
       - name: say hello
         run: echo "hello from GA"
+
       - name: show date
         run: date
+
       - name: show os
         run: uname -a
+
+      - name: show python version
+        run: python --version
+
+      - name: show git version
+        run: git --version
+
+      - name: show files
+        run: ls -la
